@@ -1,0 +1,45 @@
+{
+  "animDurationShort": 150,
+  "animDurationMed": 300,
+  "animDurationLong": 500,
+  "animEasingMicro": "OutCubic",
+  "animEasingPanel": "OutQuint",
+  "animEasingFull": "OutExpo",
+  "animBlurStrength": 16.0,
+  "animScaleFrom": 0.85,
+
+  "barHeight": 44,
+  "barPadding": 8,
+  "barSpacing": 12,
+  "cornerRadius": 12,
+  "widgetRadius": 8,
+  "panelRadius": 16,
+  "launcherWidth": 520,
+  "notifWidth": 360,
+
+  "fontFamily": "Outfit, CaskaydiaCove Nerd Font, sans-serif",
+  "fontSize": 11,
+  "fontWeightNormal": "Normal",
+  "fontWeightBold": "Bold",
+
+  "colors": {
+    "primary": "#b9c8da",
+    "onPrimary": "#243240",
+    "primaryContainer": "#3a4957",
+    "onPrimaryContainer": "#d5e4f7",
+    "secondary": "#cbd5e1",
+    "onSecondary": "#334155",
+    "background": "#0f172a",
+    "onBackground": "#cbd5e1",
+    "surface": "#1e293b",
+    "onSurface": "#f1f5f9",
+    "surfaceVariant": "#334155",
+    "onSurfaceVariant": "#cbd5e1",
+    "outline": "#475569",
+    "error": "#fda4af",
+    "onError": "#4c0519",
+    "success": "#86efac",
+    "onSuccess": "#052e16",
+    "border": "#334155"
+  }
+}

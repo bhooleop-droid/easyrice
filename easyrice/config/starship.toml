@@ -1,0 +1,38 @@
+# 🌌 EasyRice Starship prompt config
+
+format = """
+[░▒▓](fg:#3a4957)\
+$directory\
+[▓▒░](fg:#3a4957)\
+$git_branch\
+$git_status\
+$character\
+"""
+
+# Disable the line break at the start of the prompt
+add_newline = false
+
+[directory]
+style = "bg:#3a4957 fg:#d5e4f7"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "📄 "
+"Downloads" = "📥 "
+"Music" = "🎵 "
+"Pictures" = "📷 "
+
+[git_branch]
+symbol = " "
+style = "fg:#b9c8da"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "fg:#fda4af"
+format = "[($all_status$ahead_behind)]($style) "
+
+[character]
+success_symbol = "[ 🌌 ](bold fg:#b9c8da) "
+error_symbol = "[ ☄️ ](bold fg:#fda4af) "
